@@ -2,6 +2,8 @@
 
 A responsive trivia quiz web app built with vanilla JavaScript, HTML5, and CSS3. Questions are pulled live from the [Open Trivia Database](https://opentdb.com/) API, with a full game loop: setup form → timed questions → results & leaderboard.
 
+**🔗 Live demo:** [contactahmedwael-hub.github.io/QUIZ-APP-WEB](https://contactahmedwael-hub.github.io/QUIZ-APP-WEB/)
+
 ## Features
 
 - **Customizable rounds** — pick a category, difficulty (easy/medium/hard), and number of questions (1–50)
